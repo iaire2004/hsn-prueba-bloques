@@ -222,51 +222,6 @@
     ]
   },
   {
-    "numero": "530",
-    "periodo": 2026,
-    "origen": "Cámara de Diputados",
-    "categoria": "Proyecto de Ley",
-    "autor": null,
-    "descripcion": "Dictamen en el proyecto de ley venido en revisión sobre Régimen de Incentivo para Grandes Inversiones en Nuevas Industrias – Súper RIGI. (CD-6/26)",
-    "expedientes": [
-      {
-        "codigo": "CD-6/26",
-        "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/6.26/CD/PL"
-      }
-    ],
-    "comisionCabecera": "Presupuesto y Hacienda",
-    "fechaDictamen": "20/11/2026",
-    "odLink": "https://www.senado.gob.ar/parlamentario/parlamentaria/51877/downloadOrdenDia",
-    "comisiones": [
-      "Presupuesto y Hacienda",
-      "DE PRESUPUESTO Y HACIENDA",
-      "DE ECONOMÍA NACIONAL E INVERSIÓN",
-      "DE LEGISLACIÓN GENERAL"
-    ],
-    "tipoOD": "NORMAL",
-    "firmantesMayoria": [
-      "Agustín A. Monteverde",
-      "Enrique M. Goerling Lara",
-      "Nadia J. Márquez",
-      "Silvana L. Schneider",
-      "Bartolomé E. Abdala",
-      "Gonzalo Guzmán Coraita",
-      "Ezequiel Atauche",
-      "Ivanna M. Arrascaeta",
-      "Patricia Bullrich",
-      "Bruno Olivera Lucero",
-      "Carmen Álvarez Rivero",
-      "María E. Orozco",
-      "Flavio S. Fama",
-      "Guillermo E. Andrada",
-      "Maximiliano Abad",
-      "Rodolfo A. Suárez",
-      "Carlos M. Espínola",
-      "María V. Huala",
-      "Sandra M. Mendoza"
-    ]
-  },
-  {
     "numero": "431",
     "periodo": 2026,
     "origen": "Senado",
@@ -897,82 +852,6 @@
       "Anabel Fernández Sagasti",
       "María T. M. González",
       "Fernando A. Salino"
-    ]
-  },
-  {
-    "numero": "135",
-    "periodo": 2026,
-    "origen": "Cámara de Diputados",
-    "categoria": "Proyecto de Ley",
-    "autor": null,
-    "descripcion": "Dictamen en el proyecto de ley venido en revisión que deroga la legislación obsoleta - “Ley de Hojarasca”. (CD-1/26)",
-    "expedientes": [
-      {
-        "codigo": "CD-1/26",
-        "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/1.26/CD/PL"
-      }
-    ],
-    "comisionCabecera": "Asuntos Constitucionales",
-    "fechaDictamen": "17/06/2026",
-    "odLink": "https://www.senado.gob.ar/parlamentario/parlamentaria/51664/downloadOrdenDia",
-    "comisiones": [
-      "Asuntos Constitucionales",
-      "DE ASUNTOS CONSTITUCIONALES",
-      "DE LEGISLACIÓN GENERAL"
-    ],
-    "tipoOD": "ANEXO",
-    "firmantesMayoria": [
-      "María C. Moisés",
-      "Sandra M. Mendoza"
-    ]
-  },
-  {
-    "numero": "135",
-    "periodo": 2026,
-    "origen": "Cámara de Diputados",
-    "categoria": "Proyecto de Ley",
-    "autor": null,
-    "descripcion": "Dictamen en el proyecto de ley venido en revisión que deroga la legislación obsoleta - “Ley de Hojarasca”. (CD-1/26)",
-    "expedientes": [
-      {
-        "codigo": "CD-1/26",
-        "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/1.26/CD/PL"
-      }
-    ],
-    "comisionCabecera": "Asuntos Constitucionales",
-    "fechaDictamen": "17/06/2026",
-    "odLink": "https://www.senado.gob.ar/parlamentario/parlamentaria/51414/downloadOrdenDia",
-    "comisiones": [
-      "Asuntos Constitucionales",
-      "DE ASUNTOS CONSTITUCIONALES",
-      "DE LEGISLACIÓN GENERAL"
-    ],
-    "tipoOD": "NORMAL",
-    "firmantesMayoria": [
-      "Agustín P. Coto",
-      "Nadia J. Marquéz",
-      "Carmen Álvarez Rivero",
-      "Bartolomé E. Abdala",
-      "Juan C. Pagotto",
-      "Patricia Bullrich",
-      "Mariana Juri",
-      "Eduardo H. Galaretto",
-      "Enrique M. Goerling Lara"
-    ],
-    "disidencias": [
-      {
-        "tipo": "sin aclarar",
-        "firmantes": [
-          "Carlos M. Espínola"
-        ]
-      },
-      {
-        "tipo": "parcial",
-        "firmantes": [
-          "Flavio S. Fama",
-          "Eduardo A. Vischi"
-        ]
-      }
     ]
   },
   {

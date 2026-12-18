@@ -670,7 +670,7 @@
     "expedientes_probados": 1
   },
   "135": {
-    "estado": "PENDIENTE",
+    "estado": "APROBADA",
     "fecha": "17-06-2026",
     "expedientes_probados": 1
   },
@@ -2645,7 +2645,7 @@
     "expedientes_probados": 1
   },
   "530": {
-    "estado": "PENDIENTE",
+    "estado": "APROBADA CON MODIF",
     "fecha": "20-11-2026",
     "expedientes_probados": 1
   },
@@ -2880,27 +2880,27 @@
     "expedientes_probados": 1
   },
   "577": {
-    "estado": "PENDIENTE",
+    "estado": "APROBADA CON MODIF",
     "fecha": "10-12-2026",
     "expedientes_probados": 1
   },
   "578": {
-    "estado": "PENDIENTE",
+    "estado": "APROBADA",
     "fecha": "10-12-2026",
     "expedientes_probados": 1
   },
   "579": {
-    "estado": "PENDIENTE",
+    "estado": "APROBADA",
     "fecha": "10-12-2026",
     "expedientes_probados": 1
   },
   "580": {
-    "estado": "PENDIENTE",
+    "estado": "APROBADA",
     "fecha": "10-12-2026",
     "expedientes_probados": 1
   },
   "581": {
-    "estado": "PENDIENTE",
+    "estado": "APROBADA",
     "fecha": "10-12-2026",
     "expedientes_probados": 1
   },
