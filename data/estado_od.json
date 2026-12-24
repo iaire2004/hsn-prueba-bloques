@@ -532,7 +532,7 @@
   "107": {
     "estado": "PENDIENTE",
     "fecha": "02-06-2026",
-    "expedientes_probados": 1
+    "expedientes_probados": 2
   },
   "108": {
     "estado": "PENDIENTE",
@@ -3176,7 +3176,7 @@
   },
   "636": {
     "estado": "PENDIENTE",
-    "fecha": "22-12-2026",
+    "fecha": "21-12-2026",
     "expedientes_probados": 1
   },
   "637": {
