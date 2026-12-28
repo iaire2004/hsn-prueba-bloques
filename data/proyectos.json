@@ -10900,7 +10900,7 @@
     "fecha_archivo": null,
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-12-07",
+    "_ultima_revision": "2026-12-28",
     "autores_caratula": [
       "KIRCHNER, ALICIA MARGARITA ANTONIA"
     ],
@@ -10939,7 +10939,7 @@
     "fecha_archivo": null,
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-12-07",
+    "_ultima_revision": "2026-12-28",
     "autores_caratula": [
       "GUZMÁN CORAITA, GONZALO",
       "OROZCO, MARÍA EMILIA"
@@ -10979,7 +10979,7 @@
     "fecha_archivo": null,
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-12-07",
+    "_ultima_revision": "2026-12-28",
     "autores_caratula": [
       "LÓPEZ, MARÍA FLORENCIA"
     ],
@@ -11017,7 +11017,7 @@
     "fecha_archivo": null,
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-12-07",
+    "_ultima_revision": "2026-12-28",
     "autores_caratula": [
       "ROYON, FLAVIA GABRIELA"
     ],
@@ -11055,7 +11055,7 @@
     "fecha_archivo": null,
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-12-07",
+    "_ultima_revision": "2026-12-28",
     "autores_caratula": [
       "HUALA, MARÍA VICTORIA"
     ],
@@ -11093,7 +11093,7 @@
     "fecha_archivo": null,
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-12-07",
+    "_ultima_revision": "2026-12-28",
     "autores_caratula": [
       "HUALA, MARÍA VICTORIA"
     ],
@@ -47715,7 +47715,7 @@
     "fecha_archivo": null,
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-12-06",
+    "_ultima_revision": "2026-12-28",
     "autores_caratula": [
       "RECALDE, MARIANO"
     ],
@@ -47753,7 +47753,7 @@
     "fecha_archivo": null,
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-12-06",
+    "_ultima_revision": "2026-12-28",
     "autores_caratula": [
       "RECALDE, MARIANO"
     ],
@@ -47787,11 +47787,11 @@
     "sancionado": false,
     "ley_numero": null,
     "fecha_ley": null,
-    "archivado": false,
-    "fecha_archivo": null,
+    "archivado": true,
+    "fecha_archivo": "16/12/2026",
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-12-06",
+    "_ultima_revision": "2026-12-28",
     "autores_caratula": [
       "MORENO, ELIA ESTHER DEL CARMEN"
     ],
@@ -47841,7 +47841,7 @@
     "fecha_archivo": null,
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-12-06",
+    "_ultima_revision": "2026-12-28",
     "autores_caratula": [
       "LÓPEZ, CÁNDIDA CRISTINA",
       "SORIA, MARTIN IGNACIO"
@@ -47881,7 +47881,7 @@
     "fecha_archivo": null,
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-12-06",
+    "_ultima_revision": "2026-12-28",
     "autores_caratula": [
       "ABDALA, BARTOLOMÉ ESTEBAN"
     ],
@@ -47990,7 +47990,7 @@
     "fecha_archivo": null,
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-12-06",
+    "_ultima_revision": "2026-12-28",
     "autores_caratula": [
       "DE PEDRO, EDUARDO ENRIQUE"
     ],
@@ -48024,11 +48024,11 @@
     "sancionado": false,
     "ley_numero": null,
     "fecha_ley": null,
-    "archivado": false,
-    "fecha_archivo": null,
+    "archivado": true,
+    "fecha_archivo": "18/12/2026",
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-12-06",
+    "_ultima_revision": "2026-12-28",
     "autores_caratula": [
       "ABAD, MAXIMILIANO"
     ],
@@ -48067,7 +48067,7 @@
     "fecha_archivo": null,
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-12-06",
+    "_ultima_revision": "2026-12-28",
     "autores_caratula": [
       "CAPITANICH, JORGE MILTON"
     ],
@@ -48101,11 +48101,11 @@
     "sancionado": false,
     "ley_numero": null,
     "fecha_ley": null,
-    "archivado": false,
-    "fecha_archivo": null,
+    "archivado": true,
+    "fecha_archivo": "16/12/2026",
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-12-06",
+    "_ultima_revision": "2026-12-28",
     "autores_caratula": [
       "ABDALA, BARTOLOMÉ ESTEBAN"
     ],
@@ -48151,7 +48151,7 @@
     "fecha_archivo": null,
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-12-06",
+    "_ultima_revision": "2026-12-28",
     "autores_caratula": [
       "AVILA, BEATRIZ LUISA"
     ],
@@ -48189,7 +48189,7 @@
     "fecha_archivo": null,
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-12-06",
+    "_ultima_revision": "2026-12-28",
     "autores_caratula": [
       "MORENO, ELIA ESTHER DEL CARMEN"
     ],
@@ -70593,7 +70593,7 @@
     "fecha_archivo": null,
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-12-06"
+    "_ultima_revision": "2026-12-28"
   },
   {
     "nro": 362,
@@ -73326,7 +73326,7 @@
     "fecha_archivo": null,
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-12-06"
+    "_ultima_revision": "2026-12-28"
   },
   {
     "nro": 324,
@@ -74172,7 +74172,7 @@
     "fecha_archivo": null,
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-12-06"
+    "_ultima_revision": "2026-12-28"
   },
   {
     "nro": 313,
@@ -77363,7 +77363,7 @@
     "bloques_caratula": [
       "JUSTICIALISTA"
     ],
-    "_ultima_revision": "2026-12-06"
+    "_ultima_revision": "2026-12-28"
   },
   {
     "nro": 272,
@@ -77484,7 +77484,7 @@
     "bloques_caratula": [
       "JUSTICIALISTA"
     ],
-    "_ultima_revision": "2026-12-06"
+    "_ultima_revision": "2026-12-28"
   },
   {
     "nro": 270,
@@ -80751,7 +80751,7 @@
       "JUSTICIALISTA",
       "JUSTICIALISTA"
     ],
-    "_ultima_revision": "2026-12-06"
+    "_ultima_revision": "2026-12-28"
   },
   {
     "nro": 222,
@@ -82724,7 +82724,7 @@
     "bloques_caratula": [
       "JUSTICIALISTA"
     ],
-    "_ultima_revision": "2026-12-06"
+    "_ultima_revision": "2026-12-28"
   },
   {
     "nro": 192,
@@ -83251,7 +83251,7 @@
     "bloques_caratula": [
       "JUSTICIALISTA"
     ],
-    "_ultima_revision": "2026-12-06"
+    "_ultima_revision": "2026-12-28"
   },
   {
     "nro": 185,
@@ -83344,7 +83344,7 @@
     "bloques_caratula": [
       "JUSTICIALISTA"
     ],
-    "_ultima_revision": "2026-12-06"
+    "_ultima_revision": "2026-12-28"
   },
   {
     "nro": 184,
@@ -90034,7 +90034,7 @@
     "bloques_caratula": [
       "LA LIBERTAD AVANZA"
     ],
-    "_ultima_revision": "2026-12-06"
+    "_ultima_revision": "2026-12-28"
   },
   {
     "nro": 99,
@@ -90218,7 +90218,7 @@
     "bloques_caratula": [
       "UCR - UNIÓN CÍVICA RADICAL"
     ],
-    "_ultima_revision": "2026-12-06"
+    "_ultima_revision": "2026-12-28"
   },
   {
     "nro": 97,
@@ -90509,7 +90509,7 @@
     "bloques_caratula": [
       "UCR - UNIÓN CÍVICA RADICAL"
     ],
-    "_ultima_revision": "2026-12-06"
+    "_ultima_revision": "2026-12-28"
   },
   {
     "nro": 94,
@@ -90599,7 +90599,7 @@
     "bloques_caratula": [
       "UCR - UNIÓN CÍVICA RADICAL"
     ],
-    "_ultima_revision": "2026-12-06"
+    "_ultima_revision": "2026-12-28"
   },
   {
     "nro": 93,
@@ -97160,7 +97160,7 @@
     "bloques_caratula": [
       "JUSTICIALISTA"
     ],
-    "_ultima_revision": "2026-12-06"
+    "_ultima_revision": "2026-12-28"
   },
   {
     "nro": 16,
@@ -97280,7 +97280,7 @@
     "bloques_caratula": [
       "JUSTICIALISTA"
     ],
-    "_ultima_revision": "2026-12-06"
+    "_ultima_revision": "2026-12-28"
   },
   {
     "nro": 15,
@@ -97396,7 +97396,7 @@
     "bloques_caratula": [
       "JUSTICIALISTA"
     ],
-    "_ultima_revision": "2026-12-06"
+    "_ultima_revision": "2026-12-28"
   },
   {
     "nro": 14,
@@ -97487,7 +97487,7 @@
     "bloques_caratula": [
       "JUSTICIALISTA"
     ],
-    "_ultima_revision": "2026-12-06"
+    "_ultima_revision": "2026-12-28"
   },
   {
     "nro": 13,
@@ -97580,7 +97580,7 @@
     "bloques_caratula": [
       "JUSTICIALISTA"
     ],
-    "_ultima_revision": "2026-12-06"
+    "_ultima_revision": "2026-12-28"
   },
   {
     "nro": 13,
@@ -97602,14 +97602,14 @@
     "dae": "84/2026",
     "origen": "PE",
     "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/13.26/PE/PL",
-    "sancionado": false,
-    "ley_numero": null,
-    "fecha_ley": null,
-    "archivado": false,
-    "fecha_archivo": null,
+    "sancionado": true,
+    "ley_numero": "27831",
+    "fecha_ley": "19/11/2026",
+    "archivado": true,
+    "fecha_archivo": "16/12/2026",
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-12-06"
+    "_ultima_revision": "2026-12-28"
   },
   {
     "nro": 12,
@@ -97703,7 +97703,7 @@
     "bloques_caratula": [
       "JUSTICIALISTA"
     ],
-    "_ultima_revision": "2026-12-06"
+    "_ultima_revision": "2026-12-28"
   },
   {
     "nro": 11,
@@ -97825,7 +97825,7 @@
     "bloques_caratula": [
       "JUSTICIALISTA"
     ],
-    "_ultima_revision": "2026-12-06"
+    "_ultima_revision": "2026-12-28"
   },
   {
     "nro": 10,
@@ -97942,7 +97942,7 @@
     "bloques_caratula": [
       "JUSTICIALISTA"
     ],
-    "_ultima_revision": "2026-12-06"
+    "_ultima_revision": "2026-12-28"
   },
   {
     "nro": 9,
@@ -98060,7 +98060,7 @@
     "bloques_caratula": [
       "JUSTICIALISTA"
     ],
-    "_ultima_revision": "2026-12-06"
+    "_ultima_revision": "2026-12-28"
   },
   {
     "nro": 8,
@@ -98681,9 +98681,9 @@
     "dae": "1/2026",
     "origen": "S",
     "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/3.26/S/PL",
-    "sancionado": false,
-    "ley_numero": null,
-    "fecha_ley": null,
+    "sancionado": true,
+    "ley_numero": "27844",
+    "fecha_ley": "16/12/2026",
     "archivado": false,
     "fecha_archivo": null,
     "caduca": false,
@@ -98710,7 +98710,7 @@
         "fecha": "17/09/2026"
       }
     ],
-    "_ultima_revision": "2026-12-06"
+    "_ultima_revision": "2026-12-28"
   },
   {
     "nro": 2,
@@ -98957,8 +98957,8 @@
     "sancionado": false,
     "ley_numero": null,
     "fecha_ley": null,
-    "archivado": false,
-    "fecha_archivo": null,
+    "archivado": true,
+    "fecha_archivo": "16/12/2026",
     "caduca": false,
     "fecha_caduca": null,
     "autores_caratula": [
@@ -98975,7 +98975,7 @@
       }
     ],
     "fecha_dictamen": "10/09/2026",
-    "_ultima_revision": "2026-12-06"
+    "_ultima_revision": "2026-12-28"
   },
   {
     "nro": 2203,
@@ -99013,7 +99013,7 @@
     "bloques_caratula": [
       "JUSTICIALISTA"
     ],
-    "_ultima_revision": "2026-12-06"
+    "_ultima_revision": "2026-12-28"
   },
   {
     "nro": 2202,
@@ -99051,7 +99051,7 @@
     "bloques_caratula": [
       "JUSTICIA SOCIAL FEDERAL"
     ],
-    "_ultima_revision": "2026-12-06"
+    "_ultima_revision": "2026-12-28"
   },
   {
     "nro": 2200,
@@ -190165,7 +190165,7 @@
     "fecha_archivo": null,
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-12-06"
+    "_ultima_revision": "2026-12-28"
   },
   {
     "nro": 71,
@@ -190198,7 +190198,7 @@
     "fecha_archivo": null,
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-12-06",
+    "_ultima_revision": "2026-12-28",
     "autores_caratula": [
       "ROMERO, JUAN CARLOS"
     ],
@@ -190233,7 +190233,7 @@
     "fecha_archivo": null,
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-12-06"
+    "_ultima_revision": "2026-12-28"
   },
   {
     "nro": 70,
@@ -190265,7 +190265,7 @@
     "fecha_archivo": null,
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-12-06",
+    "_ultima_revision": "2026-12-28",
     "autores_caratula": [
       "ROMERO, JUAN CARLOS"
     ],
@@ -190300,7 +190300,7 @@
     "fecha_archivo": null,
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-12-06"
+    "_ultima_revision": "2026-12-28"
   },
   {
     "nro": 69,
@@ -190333,7 +190333,7 @@
     "fecha_archivo": null,
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-12-06",
+    "_ultima_revision": "2026-12-28",
     "autores_caratula": [
       "ROMERO, JUAN CARLOS"
     ],
@@ -190368,7 +190368,7 @@
     "fecha_archivo": null,
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-12-06"
+    "_ultima_revision": "2026-12-28"
   },
   {
     "nro": 68,
@@ -190394,7 +190394,7 @@
     "fecha_archivo": null,
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-12-06"
+    "_ultima_revision": "2026-12-28"
   },
   {
     "nro": 68,
@@ -190426,7 +190426,7 @@
     "fecha_archivo": null,
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-12-06",
+    "_ultima_revision": "2026-12-28",
     "autores_caratula": [
       "ROMERO, JUAN CARLOS"
     ],
@@ -190461,7 +190461,7 @@
     "fecha_archivo": null,
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-12-06"
+    "_ultima_revision": "2026-12-28"
   },
   {
     "nro": 67,
@@ -190494,7 +190494,7 @@
     "fecha_archivo": null,
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-12-06",
+    "_ultima_revision": "2026-12-28",
     "autores_caratula": [
       "ROMERO, JUAN CARLOS"
     ],
@@ -190529,7 +190529,7 @@
     "fecha_archivo": null,
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-12-06"
+    "_ultima_revision": "2026-12-28"
   },
   {
     "nro": 66,
@@ -190562,7 +190562,7 @@
     "fecha_archivo": null,
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-12-06",
+    "_ultima_revision": "2026-12-28",
     "autores_caratula": [
       "GARCÍA LARRABURU, SILVINA MARCELA"
     ],
@@ -190597,7 +190597,7 @@
     "fecha_archivo": null,
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-12-06"
+    "_ultima_revision": "2026-12-28"
   },
   {
     "nro": 65,
@@ -190630,7 +190630,7 @@
     "fecha_archivo": null,
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-12-06",
+    "_ultima_revision": "2026-12-28",
     "autores_caratula": [
       "GARCÍA LARRABURU, SILVINA MARCELA"
     ],
@@ -190665,7 +190665,7 @@
     "fecha_archivo": null,
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-12-06"
+    "_ultima_revision": "2026-12-28"
   },
   {
     "nro": 64,
@@ -190698,7 +190698,7 @@
     "fecha_archivo": null,
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-12-06",
+    "_ultima_revision": "2026-12-28",
     "autores_caratula": [
       "GARCÍA LARRABURU, SILVINA MARCELA"
     ],
@@ -190733,7 +190733,7 @@
     "fecha_archivo": null,
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-12-06"
+    "_ultima_revision": "2026-12-28"
   },
   {
     "nro": 63,
@@ -190766,7 +190766,7 @@
     "fecha_archivo": null,
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-12-06",
+    "_ultima_revision": "2026-12-28",
     "autores_caratula": [
       "GARCÍA LARRABURU, SILVINA MARCELA"
     ],
@@ -190801,7 +190801,7 @@
     "fecha_archivo": null,
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-12-06"
+    "_ultima_revision": "2026-12-28"
   },
   {
     "nro": 62,
@@ -190834,7 +190834,7 @@
     "fecha_archivo": null,
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-12-06",
+    "_ultima_revision": "2026-12-28",
     "autores_caratula": [
       "GARCÍA LARRABURU, SILVINA MARCELA"
     ],
@@ -190875,7 +190875,7 @@
     "fecha_archivo": null,
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-12-06",
+    "_ultima_revision": "2026-12-28",
     "autores_caratula": [
       "GARCÍA LARRABURU, SILVINA MARCELA"
     ],
@@ -190910,7 +190910,7 @@
     "fecha_archivo": null,
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-12-06"
+    "_ultima_revision": "2026-12-28"
   },
   {
     "nro": 60,
@@ -190943,7 +190943,7 @@
     "fecha_archivo": null,
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-12-06",
+    "_ultima_revision": "2026-12-28",
     "autores_caratula": [
       "GARCÍA LARRABURU, SILVINA MARCELA"
     ],
@@ -190978,7 +190978,7 @@
     "fecha_archivo": null,
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-12-06"
+    "_ultima_revision": "2026-12-28"
   },
   {
     "nro": 59,
@@ -191011,7 +191011,7 @@
     "fecha_archivo": null,
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-12-06",
+    "_ultima_revision": "2026-12-28",
     "autores_caratula": [
       "GARCÍA LARRABURU, SILVINA MARCELA"
     ],
@@ -191046,7 +191046,7 @@
     "fecha_archivo": null,
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-12-06"
+    "_ultima_revision": "2026-12-28"
   },
   {
     "nro": 58,
@@ -191072,7 +191072,7 @@
     "fecha_archivo": null,
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-12-06"
+    "_ultima_revision": "2026-12-28"
   },
   {
     "nro": 58,
@@ -191105,7 +191105,7 @@
     "fecha_archivo": null,
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-12-06",
+    "_ultima_revision": "2026-12-28",
     "autores_caratula": [
       "GARCÍA LARRABURU, SILVINA MARCELA"
     ],
@@ -191140,7 +191140,7 @@
     "fecha_archivo": null,
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-12-06"
+    "_ultima_revision": "2026-12-28"
   },
   {
     "nro": 57,
@@ -191174,7 +191174,7 @@
     "fecha_archivo": null,
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-12-06",
+    "_ultima_revision": "2026-12-28",
     "autores_caratula": [
       "GARCÍA LARRABURU, SILVINA MARCELA"
     ],
@@ -191234,7 +191234,7 @@
     "fecha_archivo": null,
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-12-06"
+    "_ultima_revision": "2026-12-28"
   },
   {
     "nro": 56,
@@ -191268,7 +191268,7 @@
     "fecha_archivo": null,
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-12-06",
+    "_ultima_revision": "2026-12-28",
     "autores_caratula": [
       "GARCÍA LARRABURU, SILVINA MARCELA"
     ],
@@ -191303,7 +191303,7 @@
     "fecha_archivo": null,
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-12-06"
+    "_ultima_revision": "2026-12-28"
   },
   {
     "nro": 55,
@@ -191336,7 +191336,7 @@
     "fecha_archivo": null,
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-12-06",
+    "_ultima_revision": "2026-12-28",
     "autores_caratula": [
       "GARCÍA LARRABURU, SILVINA MARCELA"
     ],
@@ -191396,7 +191396,7 @@
     "fecha_archivo": null,
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-12-06"
+    "_ultima_revision": "2026-12-28"
   },
   {
     "nro": 54,
@@ -191429,7 +191429,7 @@
     "fecha_archivo": null,
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-12-06",
+    "_ultima_revision": "2026-12-28",
     "autores_caratula": [
       "GARCÍA LARRABURU, SILVINA MARCELA"
     ],
@@ -191489,7 +191489,7 @@
     "fecha_archivo": null,
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-12-06"
+    "_ultima_revision": "2026-12-28"
   },
   {
     "nro": 53,
@@ -191522,7 +191522,7 @@
     "fecha_archivo": null,
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-12-06",
+    "_ultima_revision": "2026-12-28",
     "autores_caratula": [
       "GARCÍA LARRABURU, SILVINA MARCELA"
     ],
@@ -191582,7 +191582,7 @@
     "fecha_archivo": null,
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-12-06"
+    "_ultima_revision": "2026-12-28"
   },
   {
     "nro": 52,
@@ -191615,7 +191615,7 @@
     "fecha_archivo": null,
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-12-06",
+    "_ultima_revision": "2026-12-28",
     "autores_caratula": [
       "GARCÍA LARRABURU, SILVINA MARCELA"
     ],
@@ -191675,7 +191675,7 @@
     "fecha_archivo": null,
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-12-06"
+    "_ultima_revision": "2026-12-28"
   },
   {
     "nro": 51,
@@ -191708,7 +191708,7 @@
     "fecha_archivo": null,
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-12-06",
+    "_ultima_revision": "2026-12-28",
     "autores_caratula": [
       "GARCÍA LARRABURU, SILVINA MARCELA"
     ],
@@ -191743,7 +191743,7 @@
     "fecha_archivo": null,
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-12-06"
+    "_ultima_revision": "2026-12-28"
   },
   {
     "nro": 50,
@@ -191769,7 +191769,7 @@
     "fecha_archivo": null,
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-12-06"
+    "_ultima_revision": "2026-12-28"
   },
   {
     "nro": 50,
@@ -191802,7 +191802,7 @@
     "fecha_archivo": null,
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-12-06",
+    "_ultima_revision": "2026-12-28",
     "autores_caratula": [
       "GARCÍA LARRABURU, SILVINA MARCELA"
     ],
@@ -191837,7 +191837,7 @@
     "fecha_archivo": null,
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-12-06"
+    "_ultima_revision": "2026-12-28"
   },
   {
     "nro": 49,
@@ -191863,7 +191863,7 @@
     "fecha_archivo": null,
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-12-06"
+    "_ultima_revision": "2026-12-28"
   },
   {
     "nro": 49,
@@ -191897,7 +191897,7 @@
     "fecha_archivo": null,
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-12-06",
+    "_ultima_revision": "2026-12-28",
     "autores_caratula": [
       "GARCÍA LARRABURU, SILVINA MARCELA"
     ],
@@ -191932,7 +191932,7 @@
     "fecha_archivo": null,
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-12-06"
+    "_ultima_revision": "2026-12-28"
   },
   {
     "nro": 48,
@@ -191958,7 +191958,7 @@
     "fecha_archivo": null,
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-12-06"
+    "_ultima_revision": "2026-12-28"
   },
   {
     "nro": 48,
@@ -191990,7 +191990,7 @@
     "fecha_archivo": null,
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-12-06",
+    "_ultima_revision": "2026-12-28",
     "autores_caratula": [
       "GARCÍA LARRABURU, SILVINA MARCELA"
     ],
@@ -192025,7 +192025,7 @@
     "fecha_archivo": null,
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-12-06"
+    "_ultima_revision": "2026-12-28"
   },
   {
     "nro": 47,
@@ -192051,7 +192051,7 @@
     "fecha_archivo": null,
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-12-06"
+    "_ultima_revision": "2026-12-28"
   },
   {
     "nro": 47,
@@ -192085,7 +192085,7 @@
     "fecha_archivo": null,
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-12-06",
+    "_ultima_revision": "2026-12-28",
     "autores_caratula": [
       "GARCÍA LARRABURU, SILVINA MARCELA"
     ],
@@ -192120,7 +192120,7 @@
     "fecha_archivo": null,
     "caduca": false,
     "fecha_caduca": null,
-    "_ultima_revision": "2026-12-06"
+    "_ultima_revision": "2026-12-28"
   },
   {
     "nro": 46,
